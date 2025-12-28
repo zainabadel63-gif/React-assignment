@@ -1,0 +1,133 @@
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  width: 50%;
+  margin: 0 auto;
+  margin-bottom: 2rem;
+}
+
+.title {
+  color: #2c3e50;
+  position: relative;
+  font-size: 15px;
+  font-weight: bold;
+  padding-bottom: 20px;
+}
+
+.title::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  right: 30%;
+  width: 15%;
+  height: 4px;
+  background-color: #2c3e50;
+}
+
+.title::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 30%;
+  width: 15%;
+  height: 4px;
+  background-color: #2c3e50;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 39px;
+  }
+}
+
+.starIcon {
+  color: #2c3e50;
+  margin-top: 1rem;
+  font-size: 1.5rem;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem 0;
+  margin: 1.5rem 0;
+}
+
+.gridItem {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .gridItem {
+    width: 33.333333%;
+  }
+}
+
+.imageContainer {
+  width: 90%;
+  position: relative;
+  cursor: pointer;
+}
+
+.imageContainer:hover .overlay {
+  opacity: 1;
+}
+
+.image {
+  width: 100%;
+  position: relative;
+  border-radius: 0.5rem;
+}
+
+.overlay {
+  position: absolute;
+  display: flex;
+  transition: opacity 0.2s;
+  opacity: 0;
+  justify-content: center;
+  align-items: center;
+  inset: 0;
+  border-radius: 0.5rem;
+  background-color: rgba(74, 222, 128, 0.9); /* green-400 with 90% opacity */
+}
+
+.plusIcon {
+  font-size: 100px;
+  color: white;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.modalVisible {
+  display: flex;
+}
+
+.modalHidden {
+  display: none;
+}
+
+.modalContent {
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.modalImage {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}

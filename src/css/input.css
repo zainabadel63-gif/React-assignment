@@ -1,0 +1,7 @@
+
+.active {
+  background-color: #1abc9c;
+  padding: 10px;
+  border-radius: 8px;
+  transition: all 0.3s;
+}

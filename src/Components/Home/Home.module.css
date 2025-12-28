@@ -1,0 +1,94 @@
+.hero {
+  height: 80vh;
+  background-color: #1abc9c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.imageContainer {
+  width: 20%;
+  max-width: 200px;
+  min-width: 100px;
+  margin-bottom: 2rem;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+}
+
+.title {
+  color: white;
+  position: relative;
+  font-size: 39px;
+  font-weight: bold;
+  text-align: center;
+  margin: 1rem 0;
+  padding-bottom: 4rem; /* Space for the decorative lines */
+}
+
+.title::after {
+  content: "";
+  position: absolute;
+  top: 160%;
+  right: 13%;
+  width: 30%;
+  height: 4px;
+  background-color: white;
+}
+
+.title::before {
+  content: "";
+  position: absolute;
+  top: 160%;
+  left: 3rem; /* equivalent to left-12 (12 * 0.25rem = 3rem) */
+  width: 30%;
+  height: 4px;
+  background-color: white;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 28px;
+  }
+  
+  .title::after,
+  .title::before {
+    top: 140%;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 24px;
+  }
+  
+  .title::after,
+  .title::before {
+    top: 120%;
+  }
+}
+
+.starIcon {
+  margin-top: 1.75rem; /* 28px - equivalent to mt-7 */
+  color: white;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin-top: 0.75rem; /* 12px - equivalent to mt-3 */
+  color: white;
+  font-size: 1.25rem;
+  text-align: center;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .subtitle {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+}

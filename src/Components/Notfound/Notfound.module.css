@@ -1,0 +1,11 @@
+.notfoundText {
+  font-weight: bold;
+  font-size: 50px;
+  padding-top: 2.25rem; /* 36px - equivalent to pt-9 */
+  text-align: center;
+  color: #22c55e; /* green-500 */
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
